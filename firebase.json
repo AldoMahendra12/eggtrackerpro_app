@@ -1,0 +1,40 @@
+{
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "eggtrackerpro",
+                    "appId": "1:606740581158:android:517b7c26f50dc0fb99cfe7",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "eggtrackerpro",
+                    "configurations": {
+                        "android": "1:606740581158:android:517b7c26f50dc0fb99cfe7",
+                        "ios": "1:606740581158:ios:1066aff8e031a3c799cfe7",
+                        "macos": "1:606740581158:ios:1066aff8e031a3c799cfe7",
+                        "web": "1:606740581158:web:e93af3f096e0f88f99cfe7",
+                        "windows": "1:606740581158:web:2596b3e9f3eb1f5699cfe7"
+                    }
+                }
+            }
+        }
+    },
+    "emulators": {
+        "auth": {
+            "port": 9099
+        },
+        "firestore": {
+            "port": 8080
+        },
+        "ui": {
+            "enabled": true
+        },
+        "singleProjectMode": true
+    },
+    "firestore": {
+        "rules": "firestore.rules"
+    }
+}

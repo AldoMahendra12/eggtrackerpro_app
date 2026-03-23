@@ -1,0 +1,5 @@
+﻿Analyzing eggtrackerpro_app...                                  
+
+warning - The value of the local variable 'farmsAsync' isn't used - lib\screens\barn_management_screen.dart:25:11 - unused_local_variable
+   info - Statements in an if should be enclosed in a block - lib\screens\settings_screen.dart:83:23 - curly_braces_in_flow_control_structures
+

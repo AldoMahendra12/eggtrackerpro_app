@@ -1,0 +1,9 @@
+﻿Analyzing eggtrackerpro_app...                                  
+
+   info - The import of 'package:flutter/material.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\providers\farm_provider.dart:2:8 - unnecessary_import
+   info - Use interpolation to compose strings and values - lib\screens\analytics_screen.dart:285:17 - prefer_interpolation_to_compose_strings
+   info - Use interpolation to compose strings and values - lib\screens\dashboard_screen.dart:592:17 - prefer_interpolation_to_compose_strings
+warning - Unused import: 'package:flutter/services.dart' - lib\services\pdf_service.dart:2:8 - unused_import
+warning - Unused import: 'package:printing/printing.dart' - lib\services\pdf_service.dart:5:8 - unused_import
+   info - The imported package 'path_provider' isn't a dependency of the importing package - lib\services\pdf_service.dart:7:8 - depend_on_referenced_packages
+

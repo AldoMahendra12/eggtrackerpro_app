@@ -1,0 +1,14 @@
+Analyzing analytics_screen.dart...                              
+
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:300:30 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:363:50 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:373:50 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:382:39 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:764:37 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:765:38 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:766:37 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:907:23 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:916:37 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:917:38 - avoid_types_as_parameter_names
+   info - The parameter name 'sum' matches a visible type name - lib\screens\analytics_screen.dart:918:37 - avoid_types_as_parameter_names
+

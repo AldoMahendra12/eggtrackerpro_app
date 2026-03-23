@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "606740581158",
+    "project_id": "eggtrackerpro",
+    "storage_bucket": "eggtrackerpro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606740581158:android:517b7c26f50dc0fb99cfe7",
+        "android_client_info": {
+          "package_name": "com.eggtrackerpro.eggtrackerpro_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "606740581158-df4mbvfao36gecu924et0qnvactmg6fn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.eggtrackerpro.eggtrackerpro_app",
+            "certificate_hash": "69deb2a7700ae7884f8fd3b370b611b543532c9b"
+          }
+        },
+        {
+          "client_id": "606740581158-jsvkqt6gb7to50kgeros57arv655dkpc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.eggtrackerpro.eggtrackerpro_app",
+            "certificate_hash": "74b6847ebd4b3a96e7a1d04532c336da203e5df4"
+          }
+        },
+        {
+          "client_id": "606740581158-sh64tg4dbfir7guke5mrq7bl5pflq4qi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_blav6GYqbRmu46LJ8jIlXToIPYfGC5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "606740581158-sh64tg4dbfir7guke5mrq7bl5pflq4qi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "606740581158-70r46t9ir38nd7d5urf7tiankh24hkva.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.eggtrackerpro.eggtrackerproApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
